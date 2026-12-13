@@ -19,7 +19,7 @@ public class Pilgrim extends Util {
 
 		if (scouting) {
 			if (dangerEnemy == null && attackTarget != null) {
-				// simple just w8 to kill this shit?!
+
 				// and say w8 and collapse to all units
 				// what if prophet
 				if (mr.getRobot(mr.getVisibleRobotMap()[attackTarget.y][attackTarget.x]).unit == UnitType.Preacher
@@ -243,7 +243,7 @@ public class Pilgrim extends Util {
 					&& (mr.getRobot(mr.getVisibleRobotMap()[p2.y][p2.x]).unit == UnitType.Castle.number()
 							|| mr.getRobot(mr.getVisibleRobotMap()[p2.y][p2.x]).unit == UnitType.Church.number())
 					&& (me.karbonite == 20 || me.fuel == 100)) {
-				// TODO WTF Const
+				// TODO Check this constant.
 				return dir;
 			}
 		}
@@ -272,7 +272,7 @@ public class Pilgrim extends Util {
 
 	private static boolean canMine() {
 		return (myp.karbonite && me.karbonite != 20) || (myp.fuel && me.fuel != 100);
-		// TODO WTF Const
+		// TODO Check this constant.
 	}
 
 }

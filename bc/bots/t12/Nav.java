@@ -229,7 +229,7 @@ public class Nav extends Util {
 			}
 		}
 		if (vertical && horizontal)
-			mr.log("FuckVFuckH :((");
+			mr.log("Both map symmetries are possible");
 
 	}
 
@@ -361,7 +361,7 @@ public class Nav extends Util {
 //		while (!openSet.isEmpty()) {
 //
 //			// mr.log("hello" + fm + " - " + fm.keySet() + " - " + fm.firstKey());
-//			// (shit ERROR)fm.firstEntry is not function
+// This map does not implement firstEntry().
 //			// nn treeset, treemap suck
 //
 //			// hp = fm.firstEntry().getValue();

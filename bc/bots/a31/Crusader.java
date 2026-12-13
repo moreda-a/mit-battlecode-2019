@@ -34,9 +34,9 @@ public class Crusader extends Util {
 				firstIdiot = true;
 		}
 		checkFight();
-		// mr.log("idiot1");
+
 		if (dangerEnemy == null && attackTarget != null) {
-			// mr.log("idiot2");
+
 			mr.log("attack by a crusader. x: " + attackTarget.x + " y: " + attackTarget.y);
 			return mr.attack(myp.dxTo(attackTarget), myp.dyTo(attackTarget));
 		} else if (attackTarget == null) {
@@ -51,7 +51,7 @@ public class Crusader extends Util {
 					return mr.move(myp.dxTo(fc), myp.dyTo(fc));
 				}
 			}
-			// mr.log("idiot3");
+
 			if (dest == myp) {
 				if (mode == 0) {
 					mr.log("stoping here");
@@ -64,12 +64,12 @@ public class Crusader extends Util {
 				dest.ocastleNotDes = false;
 				dest = null;
 			}
-			// mr.log("idiot4");
+
 			// stop over calculate 20*5 = 100
 			if ((dest == null && lastTry + 5 <= me.turn) || (me.turn > 6 && lastmyp.get(me.turn - 5).x == myp.x
 					&& lastmyp.get(me.turn - 5).y == myp.y && lastTry + 5 <= me.turn)) {
 				// Nav.setTargetEnemyCastle();
-				// mr.log("idiots");
+
 				if (mode == 0) {
 					// if (madeByCastle)
 					if (firstIdiot) {// firstDest == null
@@ -86,7 +86,7 @@ public class Crusader extends Util {
 				}
 				lastTry = me.turn;
 			}
-			// mr.log("idiot5");
+
 //		if (dest == null && lastTry + 5 <= me.turn) {
 //			// Nav.setTargetEnemyCastle();
 //			mainPath = Nav.attEnemeyCastle();

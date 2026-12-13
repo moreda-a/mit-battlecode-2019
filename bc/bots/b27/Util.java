@@ -315,7 +315,7 @@ public class Util {
 			return p[po.x][size - po.y - 1];
 		if (horizontal)
 			return p[size - po.x - 1][po.y];
-		mr.log("Fuck no VH");
+		mr.log("No map symmetry detected");
 		return null;
 	}
 }

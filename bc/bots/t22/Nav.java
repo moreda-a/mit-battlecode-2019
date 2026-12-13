@@ -207,7 +207,7 @@ public class Nav extends Util {
 			}
 		}
 		if (vertical && horizontal)
-			mr.log("FuckVFuckH :((");
+			mr.log("Both map symmetries are possible");
 
 	}
 

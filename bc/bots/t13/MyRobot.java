@@ -1,6 +1,6 @@
 package bc19;
 
-//again they use y/x :((( what a retard
+// Map arrays are indexed by row, then column.
 public class MyRobot extends BCAbstractRobot {
 	// static?
 	public boolean lastTurnEnd = true;
@@ -65,7 +65,7 @@ public class MyRobot extends BCAbstractRobot {
 		} else if (action.getClass() == BuildAction.class) {
 			// what about wrong actions?!
 			// what if destroyed? TODO
-			// they will move before i track idiot!
+			// Other units can move before the next observation.
 //			BuildAction ba = (BuildAction) action;
 //			if (getVisibleRobotMap()[me.y + ba.dy][me.x + ba.dx] != 0
 //					&& getRobot(getVisibleRobotMap()[me.y + ba.dy][me.x + ba.dx]).unit == ba.build_unit)
@@ -76,7 +76,7 @@ public class MyRobot extends BCAbstractRobot {
 			if (me.karbonite == 0 && me.fuel == 0)
 				ch = true;
 		} else if (action.getClass() == MineAction.class) {
-			// wtf ?:D
+
 			ch = true;
 		} else if (action.getClass() == MoveAction.class) {
 			MoveAction ma = (MoveAction) action;

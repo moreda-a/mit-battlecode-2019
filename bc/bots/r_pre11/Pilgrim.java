@@ -77,7 +77,7 @@ public class Pilgrim extends Util {
 					&& (mr.getRobot(mr.getVisibleRobotMap()[p2.y][p2.x]).unit == UnitType.Castle.number()
 							|| mr.getRobot(mr.getVisibleRobotMap()[p2.y][p2.x]).unit == UnitType.Church.number())
 					&& (me.karbonite == 20 || me.fuel == 100)) {
-				// TODO WTF Const
+				// TODO Check this constant.
 				return dir;
 			}
 		}
@@ -106,7 +106,7 @@ public class Pilgrim extends Util {
 
 	private static boolean canMine() {
 		return (myp.karbonite && me.karbonite != 20) || (myp.fuel && me.fuel != 100);
-		// TODO WTF Const
+		// TODO Check this constant.
 	}
 
 }

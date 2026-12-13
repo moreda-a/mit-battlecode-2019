@@ -208,7 +208,7 @@ public class Nav extends Util {
 			agoal = revPoint(myCC);
 		// felan benzaram harki bere be rev khodesh hum ? :D
 		if (vertical && horizontal)
-			mr.log("FuckVFuckH :((");
+			mr.log("Both map symmetries are possible");
 		// mr.log("ll: " + agoal + "ss: " + myCC);
 
 	}

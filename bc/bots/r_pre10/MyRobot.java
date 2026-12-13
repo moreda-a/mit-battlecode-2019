@@ -1,6 +1,6 @@
 package bc19;
 
-//again they use y/x :((( what a retard
+// Map arrays are indexed by row, then column.
 public class MyRobot extends BCAbstractRobot {
 
 	// Action thisTurnAct;

@@ -22,9 +22,9 @@ public class Prophet extends Util {
 				}
 		}
 		checkFight();
-		// mr.log("idiot1");
+
 		if (dangerEnemy == null && attackTarget != null) {
-			// mr.log("idiot2");
+
 			mr.log("attack by a prophet. x: " + attackTarget.x + " y: " + attackTarget.y);
 			return mr.attack(myp.dxTo(attackTarget), myp.dyTo(attackTarget));
 		} else if (dangerEnemy == null && attackTarget == null) {
@@ -33,7 +33,7 @@ public class Prophet extends Util {
 				// mr.log("ASTAR VALUE: " + Nav.ins);
 			}
 
-			// mr.log("idiot3");
+
 			if (dest == myp) {
 				if (mode == 0) {
 					mr.log("stoping here");
@@ -43,12 +43,12 @@ public class Prophet extends Util {
 				dest.ocastleNotDes = false;
 				dest = null;
 			}
-			// mr.log("idiot4");
+
 			// stop over calculate 20*5 = 100
 			if ((dest == null && lastTry + 5 <= me.turn) || (me.turn > 6 && lastmyp.get(me.turn - 5).x == myp.x
 					&& lastmyp.get(me.turn - 5).y == myp.y && lastTry + 5 <= me.turn)) {
 				// Nav.setTargetEnemyCastle();
-				// mr.log("idiots");
+
 				if (mode == 0)
 					mainPath = Nav.defWithProphet2();
 				if (mode != 0) {
@@ -56,14 +56,14 @@ public class Prophet extends Util {
 				}
 				lastTry = me.turn;
 			}
-			// mr.log("idiot5");
+
 //			if (dest == null && lastTry + 5 <= me.turn) {
 //				// Nav.setTargetEnemyCastle();
 //				mainPath = Nav.attEnemeyCastle();
 //				lastTry = me.turn;
 //			}
 			if (dest != null && dest != myp) {
-				mr.log("idiot6");
+				mr.log("Continuing along the current path");
 				Point po = mainPath.peek();
 				if (canReach(po)) {
 					mainPath.pop();
