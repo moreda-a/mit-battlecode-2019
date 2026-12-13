@@ -17,4 +17,4 @@ The [bots directory](bc/bots/) contains multiple versions. The links below follo
 
 The source targets the Battlecode 2019 engine and its Java API. The engine supplies `BCAbstractRobot` and calls `turn()` for each unit. Load a single bot directory at a time, since each version defines its own `bc19.MyRobot`. The [saved replay](bc/replay.bc19) uses the 2019 replay format.
 
-For the previous year's implementation, see [Battlecode 2018](https://github.com/moreda-a/BC2018).
+For the previous year's implementation, see [Battlecode 2018](https://github.com/moreda-a/mit-battlecode-2018).
